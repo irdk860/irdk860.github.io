@@ -9,6 +9,8 @@ Drop in a PDF and Book Reader reflows the text into real book pages, with a two-
 - removes running headers and page numbers
 - rebuilds paragraphs and joins words split by hyphens at line ends
 - finds chapter headings and builds a contents list
+- **makes every book look consistent**, however oddly its PDF was made: headings in capitals become Title Case, a narrator or subtitle line under a chapter heading (like "ORKA") is shown as a subtitle, the date or place line under it is set small and centred, poems and song lyrics keep their line breaks, centred lines stay centred, scene breaks become one tidy ornament, and words spaced out letter by letter (C H A P T E R) are joined up. It also tidies the text: straight quotes become curly ones, `--` becomes a dash, `...` becomes an ellipsis, and stray invisible characters and spaces before commas are removed
+- **turns pages like a real book**: the page lifts and turns over (on wide screens the right-hand page turns onto the left), with a soft paper sound made by the app itself. In **Customise → Turning pages** you can choose Turn, Fade or Instant and switch the sound off. If your device is set to reduce motion, pages change without the animation
 - lets you bookmark pages with a ribbon and jump back to them
 - keeps each book on your device, so **Continue reading** reopens it at your page without choosing the PDF again
 - remembers where you stopped and shows your books on a shelf (with Remove to clear one off)
